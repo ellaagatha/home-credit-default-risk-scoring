@@ -1,0 +1,17 @@
+# Ignore raw & processed CSV datasets (too large for GitHub)
+data/*.csv
+data/*.zip
+data/*.parquet
+!data/.gitkeep
+
+# Ignore large binary model artifacts (keep JSON/CSV summaries if desired)
+home_credit_artifacts/*.joblib
+home_credit_artifacts/*.csv
+!home_credit_artifacts/.gitkeep
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
